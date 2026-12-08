@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>andrew forward</title>
+<meta name="description" content="Software engineer in Ottawa. Staff Engineer at CrossFit, part-time professor at uOttawa. Simple is the hard part.">
+<meta property="og:title" content="andrew forward">
+<meta property="og:description" content="Software engineer in Ottawa. Simple is the hard part.">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='7' fill='%23d1495b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#fbfaf7;--ink:#1f2328;--muted:#656d76;--faint:#8c959f;--line:#e7e4dd;--card:#ffffff;--accent:#d1495b;
+  --sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --serif:ui-serif,"Iowan Old Style","Charter","Georgia",serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1115;--ink:#e6edf3;--muted:#9aa4af;--faint:#6e7681;--line:#262b33;--card:#151820;--accent:#e5687a}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--faint);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+
+.hero{position:relative;height:min(78vh,620px);min-height:420px}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero path{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.hero circle{fill:var(--accent)}
+.hero .intro{position:absolute;left:0;right:0;top:clamp(48px,12vh,110px)}
+h1{font:600 clamp(40px,7vw,64px)/1 var(--sans);letter-spacing:-.03em;margin:0}
+.tag{font:italic 400 clamp(18px,2.4vw,22px)/1.4 var(--serif);color:var(--muted);margin:14px 0 0}
+.hint{position:absolute;left:0;right:0;bottom:28px;text-align:center;font-size:13px;color:var(--faint);letter-spacing:.04em;transition:opacity .4s}
+
+section{padding:40px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+h2{font:600 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin:0 0 22px}
+p{margin:0 0 14px}
+.lede{font:400 clamp(20px,2.6vw,23px)/1.5 var(--serif);text-wrap:pretty}
+.lede em{font-style:normal;background:linear-gradient(transparent 62%,color-mix(in oklab,var(--accent) 22%,transparent) 62%)}
+
+.work{display:grid;gap:22px;margin:0;padding:0;list-style:none}
+.work li{display:grid;grid-template-columns:150px 1fr;gap:18px}
+.work b{font-weight:600}
+.work .when{color:var(--faint);font-size:14px;display:block}
+.work p{margin:0;color:var(--muted)}
+.work p strong{color:var(--ink);font-weight:500}
+
+.repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.repos a{display:flex;flex-direction:column;height:100%;padding:16px 16px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none;transition:border-color .2s,transform .2s cubic-bezier(.2,.8,.2,1)}
+.repos a:hover{border-color:color-mix(in oklab,var(--accent) 45%,var(--line));transform:translateY(-2px)}
+.repos .name{font:500 15px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}
+.repos .desc{font-size:14px;line-height:1.45;color:var(--muted);margin:6px 0 12px;flex:1}
+.repos .meta{font-size:13px;color:var(--faint);display:flex;gap:14px;font-variant-numeric:tabular-nums}
+.repos .meta i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:0;font-style:normal}
+
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 32px;margin:0;padding:0;list-style:none}
+.plain{margin:0;padding:0;list-style:none}
+.plain li{padding:3px 0}
+.muted{color:var(--muted)}
+.small{font-size:15px}
+.books{font:italic 17px/1.7 var(--serif);color:var(--muted)}
+.books span{white-space:nowrap}
+
+footer{padding:56px 0 72px;border-top:1px solid var(--line)}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+.sig{font:italic 26px var(--serif);margin:28px 0 0}
+.sig::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-left:5px}
+
+@media (max-width:600px){
+  body{font-size:16px}
+  .work li{grid-template-columns:1fr;gap:2px}
+  .cols{grid-template-columns:1fr}
+  .hero{height:64vh;min-height:380px}
+}
+@media (prefers-reduced-motion:reduce){.repos a{transition:none}.repos a:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header class="hero" aria-label="andrew forward">
+  <svg id="scribble" aria-hidden="true" preserveAspectRatio="none"><path id="ink"/><circle id="dot" r="6" opacity="0"/></svg>
+  <div class="wrap intro">
+    <h1>andrew</h1>
+    <p class="tag">Complex is easy. Simple is the hard part.</p>
+  </div>
+  <div class="hint" id="hint" aria-hidden="true">scroll, and it gets simpler</div>
+</header>
+
+<main class="wrap">
+
+<section>
+  <p class="lede">I'm a software engineer in Ottawa who works on a bunch of things. I do what needs to be done, when it needs to be done. That's my superpower.</p>
+  <p class="lede">I care about simplicity. Complexity is easy to build and hard to live with. <em>Simple is the hard part</em>, and it's where I like to work.</p>
+</section>
+
+<section>
+  <h2>What I do</h2>
+  <ul class="work">
+    <li><div><b>CrossFit</b><span class="when">11 years</span></div>
+      <p><strong>Staff Engineer on payments</strong> for a business that operates in 150+ countries. I helped bring in international payments and multi-subsidiary support, so CrossFit could collect in more countries and more local currencies. PHP, MySQL, AWS, plus Stripe, CyberSource, NetSuite, Salesforce, Braze, DocuSign and friends.</p></li>
+    <li><div><b>uOttawa</b><span class="when">10 years</span></div>
+      <p><strong>Part-time professor</strong> in software engineering and computer science, mainly in English, with some French. Requirements, project management, databases, Java and web programming, programming languages, and machine learning. Course work lives at <a href="https://github.com/professor-forward">professor-forward</a>.</p></li>
+    <li><div><b>Consulting</b><span class="when">independent</span></div>
+      <p><strong>Full-stack work on real problems.</strong> Moved The Keg Ottawa's scheduling online, plus remote learning for Aeromate, hoteling for SiteValet, a news forum for The Tundra, and gifting for GiftBetter.</p></li>
+    <li><div><b>Side projects</b><span class="when">for me</span></div>
+      <p><strong>Personal finance tools that run locally:</strong> net worth, estate planning (so your assets are ready to pass on), dividend income tracked like a payday, and covered calls and cash-secured puts.</p></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Open source</h2>
+  <p class="muted small">Mostly small Elixir libraries. These are the ones people star.</p>
+  <ul class="repos" id="repos">
+    <li><a href="https://github.com/aforward/version_tasks"><span class="name">version_tasks</span><span class="desc">Mix tasks to bump your Elixir project's version.</span><span class="meta"><span><i style="background:#6e4a7e"></i>Elixir</span><span data-stars="version_tasks">★ 26</span></span></a></li>
+    <li><a href="https://github.com/aforward/webl"><span class="name">webl</span><span class="desc">A simple web crawler API written in Go.</span><span class="meta"><span><i style="background:#00add8"></i>Go</span><span data-stars="webl">★ 26</span></span></a></li>
+    <li><a href="https://github.com/aforward/safetybox"><span class="name">safetybox</span><span class="desc">Security-oriented helper functions for Elixir.</span><span class="meta"><span><i style="background:#6e4a7e"></i>Elixir</span><span data-stars="safetybox">★ 21</span></span></a></li>
+    <li><a href="https://github.com/aforward/ar2ecto"><span class="name">ar2ecto</span><span class="desc">Turn your Active Record migrations into Ecto migrations.</span><span class="meta"><span><i style="background:#6e4a7e"></i>Elixir</span><span data-stars="ar2ecto">★ 13</span></span></a></li>
+    <li><a href="https://github.com/aforward/doex"><span class="name">doex</span><span class="desc">A DigitalOcean API v2 client for Elixir (yes, another one).</span><span class="meta"><span><i style="background:#6e4a7e"></i>Elixir</span><span data-stars="doex">★ 11</span></span></a></li>
+    <li><a href="https://github.com/aforward/gen_template_api_client"><span class="name">gen_template_api_client</span><span class="desc">A template for building clients to third-party REST APIs.</span><span class="meta"><span><i style="background:#6e4a7e"></i>Elixir</span><span data-stars="gen_template_api_client">★ 7</span></span></a></li>
+  </ul>
+  <p class="muted small" style="margin-top:16px">Earlier on, I helped build the first versions of <strong>Umple</strong>, a model-oriented programming language. Everything else is on <a href="https://github.com/aforward">GitHub</a>.</p>
+</section>
+
+<section>
+  <h2>Talks &amp; writing</h2>
+  <p>Talks on <strong>Git</strong>, <strong>Elixir</strong> and <strong>Phoenix LiveView</strong> at Empex (2019, 2023), WebCamp Zagreb (2019) and OpenCamps (2017).</p>
+  <p>I blog occasionally at <a href="https://anunknown.dev">anunknown.dev</a>: short, practical how-tos on Elixir, Go, OCaml, infrastructure and testing.</p>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <ul class="plain">
+    <li><b>PhD, Computer Science</b> <span class="muted">· OCICS · software modeling</span></li>
+    <li><b>MSc, Computer Science</b> <span class="muted">· OCICS · software documentation</span></li>
+    <li><b>BASc, Software Engineering</b> <span class="muted">· University of Ottawa</span></li>
+    <li><b>Certificate in Machine Learning</b> <span class="muted">· Cornell University</span></li>
+    <li><b>P.Eng.</b> <span class="muted">· licensed in Ontario since 2018</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Toolbox</h2>
+  <ul class="cols">
+    <li><span class="muted">Languages</span> PHP, Elixir, Java, some Python, some Go</li>
+    <li><span class="muted">Data</span> MySQL, Postgres, SQLite</li>
+    <li><span class="muted">Infra</span> AWS, DigitalOcean, Fly.io, Docker</li>
+    <li><span class="muted">Also</span> Git, enough to give talks on it</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Off the clock</h2>
+  <p>Reluctant coach, mostly for kids' teams: basketball, soccer, baseball, and the occasional CrossFit Kids class. I read with my ears, mostly nonfiction. And I doodle, slowly. It's about the journey.</p>
+  <p class="books"><span>Essentialism</span> · <span>Effortless</span> · <span>Anything You Want</span> · <span>Four Thousand Weeks</span> · <span>Build</span> · <span>The Mom Test</span> · <span>Make Time</span> · <span>Zen and the Art of Motorcycle Maintenance</span> · <span>On Writing</span> · <span>Dune</span> · <a href="https://anunknown.dev/books">more</a></p>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav>
+      <a href="https://github.com/aforward">GitHub</a>
+      <a href="https://www.linkedin.com/in/aforward">LinkedIn</a>
+      <a href="https://anunknown.dev">anunknown.dev</a>
+      <a href="https://a4word.com">a4word.com</a>
+      <span class="muted">Ottawa, Canada</span>
+    </nav>
+    <p class="sig">andrew</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const svg = document.getElementById('scribble');
+  const ink = document.getElementById('ink');
+  const dot = document.getElementById('dot');
+  const hint = document.getElementById('hint');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const N = 1600, LOOPS = 22;
+  let W = 0, H = 0, calm = 0, drawn = 0, target = 0;
+
+  function path(calmness, upto) {
+    const col = Math.max(24, (W - 720) / 2 + 24);
+    const rMax = Math.min(H * 0.1, W * 0.045 + 14);
+    const x0 = col + rMax * 1.5, xe = W - Math.max(24, col * 0.5), x1 = xe - (xe - x0) * 0.08, y0 = H * 0.66;
+    const r0 = rMax * (1 - calmness);
+    const end = Math.max(2, Math.floor(N * upto));
+    let d = '';
+    for (let i = 0; i <= end; i++) {
+      const t = i / N;
+      const u = Math.min(t / 0.8, 1);
+      const k = u * LOOPS, r = r0 * Math.pow(1 - u, 1.5);
+      const a = 2 * Math.PI * k, b = a * 2.618 + 1.1, c = a * 0.413 + 2.3;
+      const x = x0 + (x1 - x0) * Math.pow(t, 1.45) + r * (Math.cos(a) + 0.38 * Math.cos(b) + 0.25 * Math.sin(c));
+      const y = y0 + r * (0.8 * Math.sin(a) + 0.32 * Math.sin(b * 1.07) + 0.22 * Math.cos(c * 1.3));
+      d += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+    }
+    if (upto >= 1) d += 'L' + xe.toFixed(1) + ' ' + y0.toFixed(1);
+    return { d, xe, y0 };
+  }
+
+  function render() {
+    const p = path(calm, drawn);
+    ink.setAttribute('d', p.d);
+    dot.setAttribute('cx', p.xe);
+    dot.setAttribute('cy', p.y0);
+    dot.setAttribute('opacity', drawn >= 1 ? 1 : 0);
+  }
+
+  function size() {
+    const r = svg.getBoundingClientRect();
+    W = r.width; H = r.height;
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    render();
+  }
+
+  function onScroll() {
+    target = Math.min(1, Math.max(0, scrollY / (H * 0.7)));
+    hint.style.opacity = scrollY > 20 ? 0 : '';
+    if (reduce) { calm = target; render(); } else wake();
+  }
+
+  let running = false;
+  function wake() { if (!running) { running = true; requestAnimationFrame(tick); } }
+  function tick() {
+    if (drawn < 1) drawn = Math.min(1, drawn + (1 - drawn) * 0.035 + 0.002);
+    calm += (target - calm) * 0.12;
+    if (Math.abs(target - calm) < 0.001) calm = target;
+    render();
+    if (drawn < 1 || calm !== target) requestAnimationFrame(tick); else running = false;
+  }
+
+  addEventListener('resize', size);
+  addEventListener('scroll', onScroll, { passive: true });
+  size();
+  if (reduce) { drawn = 1; render(); } else wake();
+
+  fetch('https://api.github.com/users/aforward/repos?per_page=100')
+    .then(r => r.ok ? r.json() : [])
+    .then(list => list.forEach(r => {
+      const el = document.querySelector(`[data-stars="${r.name}"]`);
+      if (el) el.textContent = '★ ' + r.stargazers_count;
+    }))
+    .catch(() => {});
+})();
+</script>
+</body>
+</html>
