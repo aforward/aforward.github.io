@@ -115,17 +115,10 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
 </section>
 
 <section>
-  <h2>Open source</h2>
-  <p class="muted small">Mostly small Elixir libraries. These are the ones people star.</p>
-  <ul class="repos" id="repos">
-    <li><a href="https://github.com/aforward/version_tasks"><span class="name">version_tasks</span><span class="desc">Mix tasks to bump your Elixir project's version.</span><span class="meta"><span><i style="background:#6e4a7e"></i>Elixir</span><span data-stars="version_tasks">★ 26</span></span></a></li>
-    <li><a href="https://github.com/aforward/webl"><span class="name">webl</span><span class="desc">A simple web crawler API written in Go.</span><span class="meta"><span><i style="background:#00add8"></i>Go</span><span data-stars="webl">★ 26</span></span></a></li>
-    <li><a href="https://github.com/aforward/safetybox"><span class="name">safetybox</span><span class="desc">Security-oriented helper functions for Elixir.</span><span class="meta"><span><i style="background:#6e4a7e"></i>Elixir</span><span data-stars="safetybox">★ 21</span></span></a></li>
-    <li><a href="https://github.com/aforward/ar2ecto"><span class="name">ar2ecto</span><span class="desc">Turn your Active Record migrations into Ecto migrations.</span><span class="meta"><span><i style="background:#6e4a7e"></i>Elixir</span><span data-stars="ar2ecto">★ 13</span></span></a></li>
-    <li><a href="https://github.com/aforward/doex"><span class="name">doex</span><span class="desc">A DigitalOcean API v2 client for Elixir (yes, another one).</span><span class="meta"><span><i style="background:#6e4a7e"></i>Elixir</span><span data-stars="doex">★ 11</span></span></a></li>
-    <li><a href="https://github.com/aforward/gen_template_api_client"><span class="name">gen_template_api_client</span><span class="desc">A template for building clients to third-party REST APIs.</span><span class="meta"><span><i style="background:#6e4a7e"></i>Elixir</span><span data-stars="gen_template_api_client">★ 7</span></span></a></li>
-  </ul>
-  <p class="muted small" style="margin-top:16px">Earlier on, I helped build the first versions of <strong>Umple</strong>, a model-oriented programming language. Everything else is on <a href="https://github.com/aforward">GitHub</a>.</p>
+  <h2>Open source, sort of</h2>
+  <p>I don't open source much, and when I do, it's usually a tiny experiment. Sure, you can look here, but it's not reflective of what I can do.</p>
+  <p class="muted small"><a href="https://github.com/aforward/version_tasks">version_tasks</a> · <a href="https://github.com/aforward/webl">webl</a> · <a href="https://github.com/aforward/safetybox">safetybox</a> · <a href="https://github.com/aforward/ar2ecto">ar2ecto</a> · <a href="https://github.com/aforward/doex">doex</a></p>
+  <p class="muted small">Earlier on, I helped build the first versions of <strong>Umple</strong>, a model-oriented programming language. Everything else is on <a href="https://github.com/aforward">GitHub</a>.</p>
 </section>
 
 <section>
@@ -243,13 +236,6 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
   size();
   if (reduce) { drawn = 1; render(); } else wake();
 
-  fetch('https://api.github.com/users/aforward/repos?per_page=100')
-    .then(r => r.ok ? r.json() : [])
-    .then(list => list.forEach(r => {
-      const el = document.querySelector(`[data-stars="${r.name}"]`);
-      if (el) el.textContent = '★ ' + r.stargazers_count;
-    }))
-    .catch(() => {});
 })();
 </script>
 </body>
