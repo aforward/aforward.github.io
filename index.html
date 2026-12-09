@@ -51,6 +51,13 @@ p{margin:0 0 14px}
 .work p strong{color:var(--ink);font-weight:500}
 
 
+.talks{margin:0;padding:0;list-style:none}
+.talks li{display:grid;grid-template-columns:56px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.talks li:first-child{border-top:0}
+.talks .yr{color:var(--faint);font-size:14px;font-variant-numeric:tabular-nums;padding-top:2px}
+.talks .t{display:block;font-weight:500;line-height:1.4}
+.talks .v{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+.talks .p{display:block;font-size:15px;color:var(--muted);margin-top:6px;line-height:1.5}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 32px;margin:0;padding:0;list-style:none}
 .plain{margin:0;padding:0;list-style:none}
 .plain li{padding:3px 0}
@@ -113,9 +120,26 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
   <p class="muted small">Earlier on, I helped build the first versions of <strong>Umple</strong>, a model-oriented programming language. Everything else is on <a href="https://github.com/aforward">GitHub</a>.</p>
 </section>
 
+<section id="talks">
+  <h2>Talks</h2>
+  <!-- talks:start -->
+  <ul class="talks">
+    <li><span class="yr">2023</span><span><span class="t">Recommending Elixir To Build a Recommendation Engine?</span><span class="v">EMPEX NY · <a href="https://anunknown.dev/articles/empex-2023-machine-learning">blog</a> · <a href="https://github.com/aforward-oss/empex_recommend">code</a></span><span class="p">We built a recommender system for our gifting platform using Elixir&#x27;s new(ish) ML capabilities, namely scholar and NX.</span></span></li>
+    <li><span class="yr">2020</span><span><span class="t">Offering each student an individualized exam</span><span class="v">UOttawa Awards</span><span class="p">Proctoring exams in an online world is complicated.</span></span></li>
+    <li><span class="yr">2019</span><span><span class="t">git rebase -i HEAD~25</span><span class="v">Web Camp Zagreb · <a href="https://www.youtube.com/watch?v=V53cpDt2dr0">video</a> · <a href="https://anunknown.dev/articles/git-rebase-webcampzg">blog</a></span><span class="p">Many developers interact with git a lot, like a lot a lot. Let&#x27;s pull back the curtain and learn some practical rebase, cherry-pick, etc.</span></span></li>
+    <li><span class="yr">2019</span><span><span class="t">LiveView - Rich Client Side Experience Delivered from the Server</span><span class="v">EMPEX NY · <a href="https://www.youtube.com/watch?v=KvvkWiECvjY">video</a> · <a href="https://anunknown.dev/articles/empex-2019-liveview">blog</a> · <a href="https://github.com/empex2019liveview">code</a></span><span class="p">LiveView is launched, come learn more about the return to server side programming being used to manage client side state.</span></span></li>
+    <li><span class="yr">2018</span><span><span class="t">The Forever Developer</span><span class="v">U Waterloo CS446</span><span class="p">Some people never stop loving to code.</span></span></li>
+    <li><span class="yr">2017</span><span><span class="t">Using (Controlled) Live Coding To Interactively Teach Programming Language Concepts</span><span class="v">CSER</span><span class="p">Normally, live code editors provide an ability to keep remote clients in sync between all users.</span></span></li>
+    <li><span class="yr">2017</span><span><span class="t">Power of Zero</span><span class="v">ElixirConf USA · <a href="https://www.youtube.com/watch?v=4LIXBW58yIk">video</a> · <a href="https://www.slideshare.net/aaforward/power-of-zero-79570500">slideshare</a></span><span class="p">Automate. Automate. Automate.</span></span></li>
+    <li><span class="yr">2017</span><span><span class="t">Oh, the API Clients You&#x27;ll Build (in Elixir)</span><span class="v">Open Camps NY · <a href="https://anunknown.dev/articles/oh-the-apis-opencamps-2017">blog</a> · <a href="https://opencamps.org">conference</a></span><span class="p">Congratulations!</span></span></li>
+    <li><span class="yr">2017</span><span><span class="t">Elixir&#x27;s Greatest Hits: A brief, but rich, anthology of some of Elixir&#x27;s awesomeness</span><span class="v">Open Camps NY · <a href="https://opencamps.org">conference</a></span><span class="p">Elixir has been around since 2011/2012, and in those short years it has built up an excellent language, powerful tools and an inclusive community.</span></span></li>
+    <li><span class="yr">2017</span><span><span class="t">Elixir + Stripe</span><span class="v">Hamburg Elixir · <a href="https://www.slideshare.net/aaforward/accepting-payments-using-stripe-and-elixir">slideshare</a></span><span class="p">Collecting payments in Elixir using Stripe.</span></span></li>
+  </ul>
+  <!-- talks:end -->
+</section>
+
 <section>
-  <h2>Talks &amp; writing</h2>
-  <p>Talks on <strong>Git</strong>, <strong>Elixir</strong> and <strong>Phoenix LiveView</strong>: Empex 2023 on machine learning, Empex 2019 on LiveView, WebCamp Zagreb 2019 on git history as a curated story, ElixirConf 2017 on deployment, and OpenCamps 2017. Also the Elixir/Ruby meetup in Ottawa.</p>
+  <h2>Writing</h2>
   <p>I blog occasionally at <a href="https://anunknown.dev">anunknown.dev</a>: short, practical how-tos on Elixir, Go, OCaml, infrastructure and testing.</p>
 </section>
 
